@@ -191,15 +191,23 @@
 
 <section id="achievements">
   <div class="wrap">
-    <div class="achievement-intro"><p class="eyebrow">04 / NICE LITTLE MILESTONES</p><h2>Proof I leave<br>the house, too.</h2></div>
+    <div class="achievement-intro"><p class="eyebrow">04 / NICE LITTLE MILESTONES</p><h2>Proof I leave<br>the house, too.</h2><p>Select a milestone to view its proof.</p></div>
     <div class="achievement-list">
-      <article><span>01</span><div><h3>AI Fest · Open Category</h3><p>5th place <i>— 2026</i></p></div><b>↗</b></article>
-      <article><span>02</span><div><h3>Robotics & Intelligent Machines</h3><p>3rd place · Scilympics <i>— 2019</i></p></div><b>↗</b></article>
-      <article><span>03</span><div><h3>Create Show and Tell</h3><p>Champion · Scilympics <i>— 2017</i></p></div><b>↗</b></article>
+      <article><button class="achievement-trigger" type="button" data-title="AI Fest · Open Category" data-proof="images/achievements/ai-fest-2026.jpg" aria-haspopup="dialog"><span>01</span><span class="achievement-copy"><strong>AI Fest · Open Category</strong><span>5th place <i>— 2026</i></span></span><b>↗</b></button></article>
+      <article><button class="achievement-trigger" type="button" data-title="Robotics & Intelligent Machines" data-proof="images/achievements/scilympics-2019.jpg" aria-haspopup="dialog"><span>02</span><span class="achievement-copy"><strong>Robotics & Intelligent Machines</strong><span>3rd place · Scilympics <i>— 2019</i></span></span><b>↗</b></button></article>
+      <article><button class="achievement-trigger" type="button" data-title="Create Show and Tell" data-proof="images/achievements/scilympics-2017.jpg" aria-haspopup="dialog"><span>03</span><span class="achievement-copy"><strong>Create Show and Tell</strong><span>Champion · Scilympics <i>— 2017</i></span></span><b>↗</b></button></article>
+      <article><button class="achievement-trigger" type="button" data-title="Consistent Dean’s Lister" data-proof="images/achievements/deans-list.jpg" aria-haspopup="dialog"><span>04</span><span class="achievement-copy"><strong>Consistent Dean’s Lister</strong><span>College</span></span><b>↗</b></button></article>
     </div>
   </div>
 </section>
 
+<dialog class="proof-dialog" id="achievementProof" aria-labelledby="proofTitle" aria-describedby="proofMessage">
+  <div class="proof-dialog-content">
+    <div class="proof-dialog-heading"><h2 id="proofTitle"></h2><button class="proof-close" type="button" aria-label="Close proof viewer">×</button></div>
+    <img id="proofImage" alt="" hidden>
+    <p class="proof-message" id="proofMessage"></p>
+  </div>
+</dialog>
 
 
 <section id="contact">
@@ -272,6 +280,27 @@ document.getElementById('copyEmail').addEventListener('click', e => {
   navigator.clipboard.writeText('kirkdungog23@gmail.com')
     .then(() => { btn.innerHTML = 'Copied — thanks! <span>✓</span>'; })
     .catch(() => { btn.innerHTML = 'Copy failed — use the email link above <span>↗</span>'; });
+});
+
+const achievementDialog = document.getElementById('achievementProof');
+const proofImage = document.getElementById('proofImage');
+const proofMessage = document.getElementById('proofMessage');
+document.querySelector('.proof-close').addEventListener('click', () => achievementDialog.close());
+document.querySelectorAll('.achievement-trigger').forEach(button => {
+  button.addEventListener('click', () => {
+    const proofPath = button.dataset.proof;
+    document.getElementById('proofTitle').textContent = button.dataset.title;
+    proofImage.hidden = true;
+    proofImage.alt = `${button.dataset.title} proof`;
+    proofMessage.hidden = false;
+    const proofPathLabel = document.createElement('code');
+    proofPathLabel.textContent = proofPath;
+    proofMessage.replaceChildren(document.createTextNode('Proof image not added yet. Add it at '), proofPathLabel, document.createTextNode('.'));
+    proofImage.onload = () => { proofImage.hidden = false; proofMessage.hidden = true; };
+    proofImage.onerror = () => { proofImage.hidden = true; proofMessage.hidden = false; };
+    proofImage.src = proofPath;
+    achievementDialog.showModal();
+  });
 });
 
 document.querySelectorAll('.project-visual img').forEach(image => {
