@@ -307,14 +307,29 @@ main section { padding: 110px 0; border: 0; }
 #achievements { background: #1b0e13; }
 #achievements .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 60px; align-items: start; }
 .achievement-intro h2 { font-size: clamp(2.3rem,4vw,3.4rem); }
+.achievement-intro > p:not(.eyebrow) { margin-top: 16px; color: #a89398; font-size: .73rem; }
 .achievement-list { border-top: 1px solid #44232c; }
-.achievement-list article { display: grid; grid-template-columns: 38px 1fr 22px; gap: 13px; align-items: center; padding: 19px 0; border-bottom: 1px solid #44232c; transition: padding .2s ease, color .2s ease; }
-.achievement-list article:hover { padding-right: 8px; padding-left: 8px; color: #ff917a; }
-.achievement-list article > span { color: #ff8068; font: .58rem "DM Mono", monospace; }
-.achievement-list h3 { font: 600 .92rem var(--display); }
-.achievement-list p { margin-top: 4px; color: #a89398; font-size: .69rem; }
-.achievement-list p i { color: #ff8068; font-style: normal; }
-.achievement-list article > b { color: #ff8068; font-weight: 400; }
+.achievement-list article { border-bottom: 1px solid #44232c; }
+.achievement-trigger { display: grid; grid-template-columns: 38px 1fr 22px; gap: 13px; align-items: center; width: 100%; padding: 19px 0; border: 0; background: transparent; color: inherit; text-align: left; cursor: pointer; transition: padding .2s ease, color .2s ease; }
+.achievement-trigger:hover { padding-right: 8px; padding-left: 8px; color: #ff917a; }
+.achievement-trigger:focus-visible { outline: 2px solid #ff8068; outline-offset: 3px; }
+.achievement-trigger > span:first-child { color: #ff8068; font: .58rem "DM Mono", monospace; }
+.achievement-copy { display: block; }
+.achievement-copy strong { font: 600 .92rem var(--display); }
+.achievement-copy > span { display: block; margin-top: 4px; color: #a89398; font-size: .69rem; }
+.achievement-copy i { color: #ff8068; font-style: normal; }
+.achievement-trigger > b { color: #ff8068; font-weight: 400; }
+.proof-dialog { width: min(680px, calc(100% - 32px)); max-height: min(82vh, 760px); padding: 0; overflow: auto; border: 1px solid #55313a; border-radius: 8px; background: #1b1014; color: #f2dfdc; box-shadow: 0 24px 80px rgba(0,0,0,.55); }
+.proof-dialog::backdrop { background: rgba(8,5,7,.78); backdrop-filter: blur(4px); }
+.proof-dialog-content { padding: clamp(22px,4vw,36px); }
+.proof-dialog-heading { display: flex; justify-content: space-between; align-items: start; gap: 20px; margin-bottom: 20px; }
+.proof-dialog-heading h2 { font: 600 1.3rem/1.2 var(--display); }
+.proof-close { flex: 0 0 auto; width: 32px; height: 32px; border: 1px solid #55313a; border-radius: 50%; background: transparent; color: #ff917a; font-size: 1.3rem; line-height: 1; cursor: pointer; }
+.proof-dialog img { display: block; width: 100%; max-height: 60vh; object-fit: contain; border-radius: 4px; background: #100a0d; }
+.proof-dialog img[hidden] { display: none; }
+.proof-message { padding: 28px 20px; border: 1px dashed #55313a; border-radius: 5px; color: #b9a5aa; font-size: .78rem; line-height: 1.7; text-align: center; }
+.proof-message code { display: block; margin-top: 7px; color: #ff917a; font: .7rem "DM Mono", monospace; overflow-wrap: anywhere; }
+.proof-message[hidden] { display: none; }
 
 #contact { padding: 90px 0 100px; background: #100a0d; }
 .contact-card { display: grid; grid-template-columns: 1.05fr .95fr; gap: 55px; padding: clamp(30px,6vw,65px); border: 1px solid #48232c; border-radius: 7px; background: radial-gradient(ellipse at 18% 0%,rgba(119,28,40,.34),transparent 52%),#1a0e13; }
