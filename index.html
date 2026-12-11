@@ -45,7 +45,8 @@
       </div>
     </div>
     <div class="photo-frame">
-      <img src="/form.jpg" alt="Portrait of Kirk Dungog" onerror="this.remove()">
+      <img src="images/profile.jpg" alt="Portrait of Kirk Dungog" onerror="this.remove()">
+      <div class="photo-placeholder"><b>Your portrait</b><code>images/profile.jpg</code></div>
     </div>
   </div>
 </header>
@@ -114,7 +115,10 @@
     <h2>Projects</h2>
 
     <article class="project">
-      <div class="shot">Add a screenshot here<br>(images/plant-detection.png)</div>
+      <div class="shot">
+        <img src="images/plant-detection.png" alt="Invasive plant detection project preview" onerror="this.remove()">
+        <div class="shot-placeholder"><b>Project preview</b><code>images/plant-detection.png</code></div>
+      </div>
       <div>
         <span class="badge">Thesis / capstone</span>
         <h3>AI-powered invasive plant detection and mapping</h3>
@@ -124,15 +128,14 @@
           <div><dt>Details: </dt><dd>Dataset of 4,000 annotated images covering four species: Water Hyacinth, Water Lettuce, Siam Weed, and West Indian Lantana. Took part in model training, performance evaluation, and statistical analysis of the detection results.</dd></div>
         </dl>
         <ul class="chips"><li>Python</li><li>YOLOv8n</li><li>Dataset annotation</li></ul>
-        <div class="links">
-          <a href="https://github.com/YOUR-USERNAME/YOUR-REPO" target="_blank" rel="noopener">Source code</a>
-        </div>
-        
       </div>
     </article>
 
     <article class="project">
-      <div class="shot">Add a screenshot here<br>(images/packet-tracer.png)</div>
+      <div class="shot">
+        <img src="images/hotel-crm.png" alt="Hotel CRM project preview" onerror="this.remove()">
+        <div class="shot-placeholder"><b>Project preview</b><code>images/hotel-crm.png</code></div>
+      </div>
       <div>
         <span class="badge">School Project</span>
         <h3>HOTEL CRM</h3>
@@ -151,7 +154,10 @@
 
 
     <article class="project">
-      <div class="shot">Add a screenshot here<br>(images/packet-tracer.png)</div>
+      <div class="shot">
+        <img src="images/logistics-pos.png" alt="Logistics and point-of-sale project preview" onerror="this.remove()">
+        <div class="shot-placeholder"><b>Project preview</b><code>images/logistics-pos.png</code></div>
+      </div>
       <div>
         <span class="badge">School Project</span>
         <h3>Logistics Management and Point-of-Sale System</h3>
@@ -170,7 +176,10 @@
 
     
     <article class="project">
-  <div class="shot">Add a screenshot here<br>(images/qamsor-forecast.png)</div>
+      <div class="shot">
+        <img src="images/population-forecast.png" alt="Asian population forecasting project preview" onerror="this.remove()">
+        <div class="shot-placeholder"><b>Project preview</b><code>images/population-forecast.png</code></div>
+      </div>
   <div>
     <span class="badge">School Project</span>
     <h3>Asian Population Forecasting with ARIMA</h3>
@@ -186,7 +195,10 @@
 </article>
 
 <article class="project">
-  <div class="shot">Add a screenshot here<br>(images/language-detect.png)</div>
+  <div class="shot">
+    <img src="images/language-detection.png" alt="Language detection web app preview" onerror="this.remove()">
+    <div class="shot-placeholder"><b>Project preview</b><code>images/language-detection.png</code></div>
+  </div>
   <div>
     <span class="badge">Personal Project</span>
     <h3>Language Detection Web App</h3>
@@ -251,6 +263,13 @@ document.getElementById('copyEmail').addEventListener('click', e => {
   navigator.clipboard.writeText('kirkdungog23@gmail.com')
     .then(() => { btn.textContent = 'Email copied'; })
     .catch(() => { btn.textContent = 'Copy failed. Use the Email card above.'; });
+});
+
+document.querySelectorAll('.photo-frame img, .shot img').forEach(image => {
+  const frame = image.closest('.photo-frame, .shot');
+  const showImage = () => frame.classList.add('has-image');
+  image.addEventListener('load', showImage);
+  if (image.complete && image.naturalWidth) showImage();
 });
 </script>
 </body>
