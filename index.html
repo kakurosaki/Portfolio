@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Kirk Dungog | Computer Science Portfolio">
 <meta property="og:description" content="BS Computer Science student: web development, networking, and computer vision projects.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2718%27 fill=%27%232e6b45%27/%3E%3Crect x=%2722%27 y=%2722%27 width=%2756%27 height=%2756%27 fill=%27none%27 stroke=%27%23fff%27 stroke-width=%269%27/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23ff4b32'/%3E%3Ctext x='50' y='66' text-anchor='middle' font-size='48' font-family='Arial' font-weight='bold' fill='white'%3EK%3C/text%3E%3C/svg%3E">
 <title>Kirk Dungog | Computer Science Portfolio</title>
 <meta name="description" content="Portfolio of Kirk Dungog, BS Computer Science student focused on software development and computer vision.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="style.css">
 </head>
@@ -18,212 +18,183 @@
 <body>
 <a class="skip" href="#about">Skip to content</a>
 
-<nav>
+<nav class="site-nav">
   <div class="wrap">
-    <a class="logo" href="#top">My Portfolio</a>
-    <ul>
+    <a class="logo" href="#top"><span class="logo-mark">K.</span><span>Kirk Dungog<small>developer in progress</small></span></a>
+    <ul class="nav-links">
       <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
-      <li><a href="#achievements">Achievements</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
+    <a class="nav-cta" href="mailto:kirkdungog23@gmail.com">Let’s talk <span aria-hidden="true">↗</span></a>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
-    <div>
-      <div class="detect">
-        <span class="tag">This is me!</span>
-        <h1>Kirk Dungog</h1>
-        <p class="role">BS Computer Science student building web apps and computer vision models.</p>
-      </div>
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="live-dot"></span> BACOLOD CITY, PH · CS ’27</p>
+      <h1>I turn<br>curiosity<br><span class="accent-word">into code<span class="scribble">.</span></span></h1>
+      <p class="hero-intro">Hey, I’m Kirk — a computer science student who likes building things that are useful, thoughtful, and a little bit unexpected.</p>
       <div class="hero-actions">
-        <a class="btn primary" href="#projects">View projects</a>
-        <a class="btn secondary" href="#contact">Contact me</a>
+        <a class="btn primary" href="#projects">See what I make <span aria-hidden="true">↘</span></a>
+        <a class="text-link" href="#about">A little about me <span aria-hidden="true">↓</span></a>
       </div>
+      <div class="hero-footnote"><span class="footnote-line"></span> Currently learning by building.</div>
     </div>
-    <div class="photo-frame">
-      <img src="images/profile.jpg" alt="Portrait of Kirk Dungog" onerror="this.remove()">
-      <div class="photo-placeholder"><b>Your portrait</b><code>images/profile.jpg</code></div>
+    <div class="hero-art" aria-label="Portrait and project highlights">
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+      <div class="portrait-frame">
+        <img src="form.jpg" alt="Portrait of Kirk Dungog">
+        <span class="portrait-stamp">NICE TO<br>MEET YOU! <span>✳</span></span>
+      </div>
+      <div class="float-card float-card-top"><span class="float-icon">✳</span><span><b>Computer science</b><small>Class of 2027</small></span></div>
+      <div class="float-card float-card-bottom"><strong>4,000</strong><span>images in our<br>plant dataset</span></div>
+      <span class="art-caption">a human, not a template <span>↗</span></span>
     </div>
   </div>
+  <div class="hero-scribble" aria-hidden="true">build / learn / repeat</div>
 </header>
 
 <main>
 
 <section id="about">
   <div class="wrap">
-    <h2>About me</h2>
-    <div class="about">
-      <div>
-        <p>I am a BS Computer Science student at the University of Negros Occidental-Recoletos in Bacolod City, graduating in 2027. I enjoy turning ideas into working software, from REST APIs and React front ends to trained object detection models.</p>
-        <P>A student seeking to apply his technical skills, gain industry experience, and contribute to innovative software solutions.</P>
-        <p><b>Career interests:</b> software development, AI and computer vision, backend and web development.</p>
+    <div class="section-heading">
+      <p class="eyebrow">01 / THE PERSON BEHIND THE SCREEN</p>
+      <h2>More than a<br><span class="outline-text">keyboard</span> person.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy">
+        <p class="about-lead">I’m a CS student at UNO-R, based in Bacolod. I like the moment an idea stops being an idea and starts working in someone’s hands.</p>
+        <p>Some days that means wiring up an API or making a React interface feel right. Other days it’s teaching a model to spot invasive plants. I’m still figuring things out — that’s the fun part.</p>
+        <a class="text-link" href="#contact">Have a project in mind? <span aria-hidden="true">↗</span></a>
       </div>
-      <ul class="facts">
-        <li><b>Program</b><span>BS Computer Science</span></li>
-        <li><b>School</b><span>University of Negros Occidental-Recoletos</span></li>
-        <li><b>Expected graduation</b><span>2027</span></li>
-        <li><b>Senior high school</b><span>STEM, Negros Occidental High School</span></li>
-        <li><b>Location</b><span>Bacolod City, Philippines</span></li>
-      </ul>
+      <div class="about-collage">
+        <div class="stat-card stat-card-red"><strong>05<span>th</span></strong><p>AI Fest 2026<br>Open Category</p><span class="stat-star">✳</span></div>
+        <div class="note-card"><span class="note-pin"></span><p>Good work comes from being curious enough to ask one more question.</p><span>— note to self</span></div>
+        <div class="about-coordinates">10°40' N<br>122°57' E</div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="skills">
+<section class="toolbox" id="skills">
   <div class="wrap">
-    <h2>Technical skills</h2>
-    <div class="skills">
-      <div class="skill-group">
-        <h3>Programming</h3>
-        <ul class="chips"><li>Java</li><li>JavaScript</li><li>Python</li></ul>
-      </div>
-      <div class="skill-group">
-        <h3>Backend</h3>
-        <ul class="chips"><li>Node.js</li><li>Express.js</li><li>REST API</li></ul>
-      </div>
-      <div class="skill-group">
-        <h3>Frontend</h3>
-        <ul class="chips"><li>React</li><li>HTML</li><li>CSS</li><li>Bootstrap</li></ul>
-      </div>
-      <div class="skill-group">
-        <h3>Databases</h3>
-        <ul class="chips"><li>PostgreSQL</li><li>MongoDB</li></ul>
-      </div>
-      <div class="skill-group">
-        <h3>Tools</h3>
-        <ul class="chips"><li>Git</li><li>GitHub</li><li>Visual Studio Code</li><li>Cisco Packet Tracer</li></ul>
-      </div>
-      <div class="skill-group">
-        <h3>Computer vision</h3>
-        <ul class="chips"><li>YOLOv8n</li><li>Object detection</li><li>Dataset annotation</li><li>Model training</li><li>Performance evaluation</li></ul>
-      </div>
-      <div class="skill-group">
-        <h3>Core knowledge</h3>
-        <ul class="chips"><li>Object-oriented programming</li><li>Data structures and algorithms</li><li>Debugging</li><li>Networking (routing, VPN/IPsec, QoS)</li></ul>
-      </div>
+    <div class="toolbox-head">
+      <div><p class="eyebrow">02 / THINGS I WORK WITH</p><h2>My current<br>toolbox<span class="accent-word">.</span></h2></div>
+      <p>Not a checklist. Just tools I’ve used to make real things, and keep learning with.</p>
     </div>
-    <p class="soft"><b>Soft skills:</b> problem solving and critical thinking, teamwork and collaboration, communication, adaptability and willingness to learn.</p>
+    <div class="toolbox-grid">
+      <article class="tool-card"><span class="tool-number">A</span><h3>Build the interface</h3><p>React · JavaScript · HTML · CSS · Bootstrap</p><span class="tool-doodle">↗</span></article>
+      <article class="tool-card"><span class="tool-number">B</span><h3>Make it work</h3><p>Node.js · Express · REST APIs · Java · Python</p><span class="tool-doodle">⌘</span></article>
+      <article class="tool-card"><span class="tool-number">C</span><h3>Give it a brain</h3><p>YOLOv8n · scikit-learn · pandas · model evaluation</p><span class="tool-doodle">✳</span></article>
+      <article class="tool-card"><span class="tool-number">D</span><h3>Keep data in order</h3><p>PostgreSQL · MongoDB · Git · GitHub</p><span class="tool-doodle">◫</span></article>
+    </div>
   </div>
 </section>
 
-<section id="projects">
+<section class="work-section" id="projects">
   <div class="wrap">
-    <h2>Projects</h2>
-
-    <article class="project">
-      <div class="shot">
-        <img src="images/plant-detection.png" alt="Invasive plant detection project preview" onerror="this.remove()">
-        <div class="shot-placeholder"><b>Project preview</b><code>images/plant-detection.png</code></div>
-      </div>
-      <div>
-        <span class="badge">Thesis / capstone</span>
-        <h3>AI-powered invasive plant detection and mapping</h3>
-        <p>Thesis / capstone project. An object detection system that finds invasive plant species in images and maps where they occur.</p>
-        <dl class="meta">
-          
-          <div><dt>Details: </dt><dd>Dataset of 4,000 annotated images covering four species: Water Hyacinth, Water Lettuce, Siam Weed, and West Indian Lantana. Took part in model training, performance evaluation, and statistical analysis of the detection results.</dd></div>
-        </dl>
-        <ul class="chips"><li>Python</li><li>YOLOv8n</li><li>Dataset annotation</li></ul>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="shot">
-        <img src="images/hotel-crm.png" alt="Hotel CRM project preview" onerror="this.remove()">
-        <div class="shot-placeholder"><b>Project preview</b><code>images/hotel-crm.png</code></div>
-      </div>
-      <div>
-        <span class="badge">School Project</span>
-        <h3>HOTEL CRM</h3>
-        <p>A comprehensive Hotel Customer Relationship Management system built with React, Express, and PostgreSQL, prepared for AWS deployment with an S3-hosted frontend, an EC2-hosted API, and a Lambda-powered room-status sync.</p>
-        <dl class="meta">
-
-          <div><dt>Details: </dt><dd>Developed a full-stack web application using React for the frontend, Express for the backend, and PostgreSQL for the database. The application was designed to be deployed on AWS with an S3-hosted frontend, an EC2-hosted API, and a Lambda-powered room-status sync feature.</dd></div>
-        </dl>
-        <ul class="chips"><li>React</li><li>Express</li><li>PostgreSQL</li></ul>
-        <div class="links">
-          <a href="https://github.com/kakurosaki/HOTEL-CRM" target="_blank" rel="noopener">Project files</a>
-        </div>
-       
-      </div>
-    </article>
-
-
-    <article class="project">
-      <div class="shot">
-        <img src="images/logistics-pos.png" alt="Logistics and point-of-sale project preview" onerror="this.remove()">
-        <div class="shot-placeholder"><b>Project preview</b><code>images/logistics-pos.png</code></div>
-      </div>
-      <div>
-        <span class="badge">School Project</span>
-        <h3>Logistics Management and Point-of-Sale System</h3>
-        <p>A full-stack inventory and point-of-sale web app for managing products, suppliers, purchase orders, and sales checkout, with role-based access for admin and staff accounts.</p>
-        <dl class="meta">
-
-          <div><dt>Details: </dt><dd>Built with React (Vite) on the frontend and a Node backend with PostgreSQL. Features include a product catalog with SKU and stock tracking, low-stock reorder thresholds, purchase order workflow (open, claimed, denied), a checkout that automatically deducts stock, an inventory movement audit log, and bcrypt-hashed authentication with admin and staff roles.</dd></div>
-        </dl>
-         <ul class="chips"><li>React</li><li>Vite</li><li>Node.js</li><li>PostgreSQL</li></ul>
-        <div class="links">
-          <a href="https://github.com/kakurosaki/sof" target="_blank" rel="noopener">Project files</a>
-        </div>
-       
-      </div>
-    </article>
-
-    
-    <article class="project">
-      <div class="shot">
-        <img src="images/population-forecast.png" alt="Asian population forecasting project preview" onerror="this.remove()">
-        <div class="shot-placeholder"><b>Project preview</b><code>images/population-forecast.png</code></div>
-      </div>
-  <div>
-    <span class="badge">School Project</span>
-    <h3>Asian Population Forecasting with ARIMA</h3>
-    <p>A Python time-series pipeline that cleans historical population data for Asian countries, fits and validates ARIMA models, and forecasts population 12 years ahead.</p>
-    <dl class="meta">
-      <div><dt>Details: </dt><dd>Built an end-to-end forecasting workflow over 1960–2023 World Bank-style population data. Includes data cleaning, stationarity testing (ADF) with automatic differencing, ARIMA order selection by AIC, rolling-forecast validation, held-out testing, and RMSE/MAPE evaluation. Generates per-country forecasts, diagnostic plots, metrics reports, and logs.</dd></div>
-    </dl>
-    <ul class="chips"><li>Python</li><li>pandas</li><li>statsmodels</li><li>ARIMA</li></ul>
-    <div class="links">
-      <a href="https://github.com/kakurosaki/QAMSOR" target="_blank" rel="noopener">Project files</a>
+    <div class="work-heading">
+      <div><p class="eyebrow">03 / A FEW THINGS I’VE MADE</p><h2>Selected<br><span class="outline-text">side quests.</span></h2></div>
+      <p>Class projects, late-night experiments, and one very leafy thesis. Pick a lane.</p>
     </div>
-  </div>
-</article>
-
-<article class="project">
-  <div class="shot">
-    <img src="images/language-detection.png" alt="Language detection web app preview" onerror="this.remove()">
-    <div class="shot-placeholder"><b>Project preview</b><code>images/language-detection.png</code></div>
-  </div>
-  <div>
-    <span class="badge">Personal Project</span>
-    <h3>Language Detection Web App</h3>
-    <p>A machine-learning web app that identifies the language of any text, with confidence scores for each candidate language, served through a Flask REST API.</p>
-    <dl class="meta">
-      <div><dt>Details: </dt><dd>Trained a Random Forest classifier on TF-IDF text features and exposed it through a Flask API with endpoints for detection, health checks, and listing supported languages. The detector returns ranked predictions with adjustable confidence thresholds, and a browser-based front end lets users paste text and see results instantly.</dd></div>
-    </dl>
-    <ul class="chips"><li>Python</li><li>Flask</li><li>scikit-learn</li><li>TF-IDF</li><li>HTML/JS</li></ul>
-    <div class="links">
-      <a href="https://github.com/joshvalenzuela/LanguageDetect" target="_blank" rel="noopener">Project files</a>
+    <div class="project-filters" role="group" aria-label="Filter projects">
+      <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Everything <span>05</span></button>
+      <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web stuff</button>
+      <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI & data</button>
     </div>
-  </div>
-</article>
 
+    <div class="project-grid">
+      <article class="project-card project-featured" data-category="ai">
+        <div class="project-visual visual-plant">
+          <img src="images/plant-detection.png" alt="Invasive plant detection project preview" onerror="this.remove()">
+          <div class="image-placeholder"><span>SCREENSHOT / 01</span><b>Drop in a plant-detection screenshot</b><code>images/plant-detection.png</code></div>
+          <span class="visual-index">01 — THESIS PROJECT</span>
+          <span class="visual-symbol" aria-hidden="true">✳</span>
+        </div>
+        <div class="project-info">
+          <div class="project-kicker"><span>AI · COMPUTER VISION</span><span>2026</span></div>
+          <h3>Not just weeds.<br><i>Invasive plant detection.</i></h3>
+          <p>Helping identify four invasive plant species with an object detection model — and mapping where they show up.</p>
+          <div class="project-bottom"><ul class="project-tags"><li>Python</li><li>YOLOv8n</li><li>4,000 images</li></ul><details class="project-more"><summary>What I did <span>＋</span></summary><p>Contributed to dataset annotation, model training, performance evaluation, and statistical analysis across Water Hyacinth, Water Lettuce, Siam Weed, and West Indian Lantana.</p></details></div>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="web">
+        <div class="project-visual visual-hotel">
+          <img src="images/hotel-crm.png" alt="Hotel CRM project preview" onerror="this.remove()">
+          <div class="image-placeholder"><span>SCREENSHOT / 02</span><b>Your hotel dashboard goes here</b><code>images/hotel-crm.png</code></div>
+          <span class="visual-index">02 — FULL STACK</span><span class="visual-symbol" aria-hidden="true">⌂</span>
+        </div>
+        <div class="project-info">
+          <div class="project-kicker"><span>WEB · FULL STACK</span><span>2025</span></div>
+          <h3>A better stay,<br>behind the scenes.</h3>
+          <p>A hotel CRM that brings guest management, room status, and operations into one place.</p>
+          <ul class="project-tags"><li>React</li><li>Express</li><li>PostgreSQL</li></ul>
+          <a class="project-link" href="https://github.com/kakurosaki/HOTEL-CRM" target="_blank" rel="noopener">Peek at the code <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="web">
+        <div class="project-visual visual-logistics">
+          <img src="images/logistics-pos.png" alt="Logistics and point-of-sale project preview" onerror="this.remove()">
+          <div class="image-placeholder"><span>SCREENSHOT / 03</span><b>Show the inventory in action</b><code>images/logistics-pos.png</code></div>
+          <span class="visual-index">03 — INVENTORY + POS</span><span class="visual-symbol" aria-hidden="true">↗</span>
+        </div>
+        <div class="project-info">
+          <div class="project-kicker"><span>WEB · FULL STACK</span><span>2025</span></div>
+          <h3>Stock in.<br>Chaos out.</h3>
+          <p>Inventory, purchase orders, and checkout in one app — with roles for staff and admins.</p>
+          <ul class="project-tags"><li>React</li><li>Node.js</li><li>PostgreSQL</li></ul>
+          <a class="project-link" href="https://github.com/kakurosaki/sof" target="_blank" rel="noopener">Peek at the code <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="ai">
+        <div class="project-visual visual-forecast">
+          <img src="images/population-forecast.png" alt="Asian population forecasting project preview" onerror="this.remove()">
+          <div class="image-placeholder"><span>SCREENSHOT / 04</span><b>Put a forecast chart here</b><code>images/population-forecast.png</code></div>
+          <span class="visual-index">04 — DATA STORY</span><span class="visual-symbol" aria-hidden="true">⌁</span>
+        </div>
+        <div class="project-info">
+          <div class="project-kicker"><span>DATA · TIME SERIES</span><span>2025</span></div>
+          <h3>Reading the<br>population curve.</h3>
+          <p>An ARIMA pipeline forecasting population trends for Asian countries, 12 years into the future.</p>
+          <ul class="project-tags"><li>Python</li><li>ARIMA</li><li>pandas</li></ul>
+          <a class="project-link" href="https://github.com/kakurosaki/QAMSOR" target="_blank" rel="noopener">Peek at the code <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project-card project-last" data-category="ai">
+        <div class="project-visual visual-language">
+          <img src="images/language-detection.png" alt="Language detection web app preview" onerror="this.remove()">
+          <div class="image-placeholder"><span>SCREENSHOT / 05</span><b>Show your language detector</b><code>images/language-detection.png</code></div>
+          <span class="visual-index">05 — MACHINE LEARNING</span><span class="visual-symbol" aria-hidden="true">Aa</span>
+        </div>
+        <div class="project-info">
+          <div class="project-kicker"><span>AI · LITTLE LANGUAGE NERD</span><span>2025</span></div>
+          <h3>What language<br>is that?</h3>
+          <p>A tiny web app that guesses the language of a text and shows its confidence scores.</p>
+          <ul class="project-tags"><li>Flask</li><li>scikit-learn</li><li>TF-IDF</li></ul>
+          <a class="project-link" href="https://github.com/joshvalenzuela/LanguageDetect" target="_blank" rel="noopener">Peek at the code <span>↗</span></a>
+        </div>
+      </article>
+    </div>
+    <p class="filter-empty" hidden>No side quests in this category just yet. Try another?</p>
   </div>
 </section>
 
 <section id="achievements">
   <div class="wrap">
-    <h2>Certifications and achievements</h2>
-    <ul class="awards">
-      <li><b>5th place, AI Fest 2026</b><span>Open Category</span></li>
-      <li><b>3rd place, Robotics and Intelligent Machines</b><span>Scilympics 2019</span></li>
-      <li><b>Champion, Create Show and Tell</b><span>Scilympics 2017</span></li>
-    </ul>
+    <div class="achievement-intro"><p class="eyebrow">04 / NICE LITTLE MILESTONES</p><h2>Proof I leave<br>the house, too.</h2></div>
+    <div class="achievement-list">
+      <article><span>01</span><div><h3>AI Fest · Open Category</h3><p>5th place <i>— 2026</i></p></div><b>↗</b></article>
+      <article><span>02</span><div><h3>Robotics & Intelligent Machines</h3><p>3rd place · Scilympics <i>— 2019</i></p></div><b>↗</b></article>
+      <article><span>03</span><div><h3>Create Show and Tell</h3><p>Champion · Scilympics <i>— 2017</i></p></div><b>↗</b></article>
+    </div>
   </div>
 </section>
 
@@ -231,26 +202,31 @@
 
 <section id="contact">
   <div class="wrap">
-    <h2>Contact</h2>
-    <p class="contact-intro">I am open to internships and entry-level roles. Email is the fastest way to reach me.</p>
-    <div class="contact-grid">
-      <a class="contact-card" href="mailto:kirkdungog23@gmail.com"><b>Email</b><span>kirkdungog23@gmail.com</span></a>
-      <a class="contact-card" href="tel:+639936377951"><b>Phone</b><span>+63 993 637 7951</span></a>
-      <a class="contact-card" href="https://github.com/kakurosaki" target="_blank" rel="noopener"><b>GitHub</b><span>github.com/kakurosaki</span></a>
-      <a class="contact-card" href="https://www.linkedin.com/in/kirkdungog" target="_blank" rel="noopener"><b>LinkedIn</b><span>linkedin.com/in/kirkdungog</span></a>
+    <div class="contact-card">
+      <div class="contact-copy">
+        <p class="eyebrow">05 / YOUR TURN</p>
+        <h2>Got a good<br>one for me<span class="accent-word">?</span></h2>
+        <p>I’m open to internships, collaborations, and conversations about building useful things. My inbox is friendly.</p>
+        <a class="btn contact-button" href="mailto:kirkdungog23@gmail.com">Say hello <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="contact-details">
+        <a href="mailto:kirkdungog23@gmail.com"><span>EMAIL</span>kirkdungog23@gmail.com <b>↗</b></a>
+        <a href="https://github.com/kakurosaki" target="_blank" rel="noopener"><span>GITHUB</span>github.com/kakurosaki <b>↗</b></a>
+        <a href="https://www.linkedin.com/in/kirkdungog" target="_blank" rel="noopener"><span>LINKEDIN</span>linkedin.com/in/kirkdungog <b>↗</b></a>
+        <button class="copy" id="copyEmail" type="button">Copy my email <span>⧉</span></button>
+      </div>
     </div>
-    <button class="copy" id="copyEmail" type="button">Copy email address</button>
   </div>
 </section>
 
 </main>
 
 <footer>
-  <div class="wrap"><span>&copy; 2026 Kirk Dungog</span><a href="#top">Back to top</a></div>
+  <div class="wrap"><span>&copy; 2026 KIRK DUNGOG · MADE WITH CURIOSITY IN BACOLOD</span><a href="#top">Back to top ↑</a></div>
 </footer>
 
 <script>
-const links = document.querySelectorAll('nav ul a');
+const links = document.querySelectorAll('.nav-links a');
 const io = new IntersectionObserver(entries => {
   entries.forEach(e => {
     if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
@@ -258,15 +234,45 @@ const io = new IntersectionObserver(entries => {
 }, { rootMargin: '-45% 0px -50% 0px' });
 document.querySelectorAll('main section').forEach(sec => io.observe(sec));
 
+const filterButtons = document.querySelectorAll('.filter-btn');
+const projectCards = document.querySelectorAll('.project-card');
+filterButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    const filter = button.dataset.filter;
+    filterButtons.forEach(item => {
+      const selected = item === button;
+      item.classList.toggle('active', selected);
+      item.setAttribute('aria-pressed', String(selected));
+    });
+    projectCards.forEach(card => {
+      card.hidden = filter !== 'all' && card.dataset.category !== filter;
+    });
+  });
+});
+
+const revealObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('in-view');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.section-heading, .about-grid, .tool-card, .work-heading, .project-card, .achievement-list article, .contact-card').forEach((item, index) => {
+  item.classList.add('reveal');
+  item.style.setProperty('--reveal-delay', `${(index % 4) * 70}ms`);
+  revealObserver.observe(item);
+});
+
 document.getElementById('copyEmail').addEventListener('click', e => {
   const btn = e.currentTarget;
   navigator.clipboard.writeText('kirkdungog23@gmail.com')
-    .then(() => { btn.textContent = 'Email copied'; })
-    .catch(() => { btn.textContent = 'Copy failed. Use the Email card above.'; });
+    .then(() => { btn.innerHTML = 'Copied — thanks! <span>✓</span>'; })
+    .catch(() => { btn.innerHTML = 'Copy failed — use the email link above <span>↗</span>'; });
 });
 
-document.querySelectorAll('.photo-frame img, .shot img').forEach(image => {
-  const frame = image.closest('.photo-frame, .shot');
+document.querySelectorAll('.project-visual img').forEach(image => {
+  const frame = image.closest('.project-visual');
   const showImage = () => frame.classList.add('has-image');
   image.addEventListener('load', showImage);
   if (image.complete && image.naturalWidth) showImage();
